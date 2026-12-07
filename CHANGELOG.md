@@ -10,6 +10,9 @@ do meio (0.**3**.0).
 
 ## [Não lançado]
 
+### Melhorado
+
+- A caixa de escritório vazio agora pode ser fechada pelo botão X; ela volta quando o escritório deixa de estar vazio e fica vazio novamente.
 ## [1.0.7] - 2026-12-07
 
 ### Corrigido
